@@ -95,13 +95,27 @@ section {
 
 }
 
+ssection h2 {
+	text-decoration: underline;
+	text-decoration-tickness: 3px;
+	text-underline-offset: 8px solid black;
+}
+
+
 /* Section headings */
 .highlighted {
+	color: black;
+	border-bottom: 3px solid black;
+	padding-bottom: 5px;
 
 }
 
 /* Lists */
 ul {
+	background-color: transparent;
+	color: black;
+	text-align: left;
+	line-height: 1.8;
 
 }
 
@@ -115,5 +129,10 @@ table, td, th {
 
 /* Footer */
 footer {
-
+	background-color: #2527CF;
+	color: white;
+	text-align: center;
+	padding: 15px;
+	margin-top: 30px;
+        
 }
