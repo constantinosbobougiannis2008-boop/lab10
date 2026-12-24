@@ -35,26 +35,31 @@ header {
 	color: white;
 	font-weight: 900;
 	text-decoration: underline;
-
+	text-decoration-color: white;
+	-webkit-text-stroke: 0.3px black;
 }
 
 #myAddress h2 {
 	color: white;
 	margin-bottom: 15px;
 	text-decoration: underline;
+	text-decoration-color: white;
 	font-weight: 900;
+	-webkit-text-stroke: 0.6px black;
 }
 #myAddress a:link {
 	color: white;
 	font-weight: 900;
 	text-decoration: underline;
-
+	text-decoration-color: white;
+	-webkit-text-stroke: 0.3px black:
 }
 
 #myAddress a:visited {
 	color: #A1170E;
 	font-weight: 900;
 	text-decoration: underline;
+
 }
 
 /* Navigation */
@@ -67,8 +72,10 @@ header {
 .main-navigation a {
 	color: black;
 	text-decoration: none;
+	margin: 0 15px;
 	padding: 0 15px;
 	font-weight: bold;
+	-webkit-text-stroke: 0.15px white;
 
 }
 
