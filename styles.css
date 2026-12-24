@@ -1,7 +1,7 @@
 /* General styling */
 body {
     font-family: Arial, sans-serif;
-    background-color: #B1DBDE;
+    background-color: #FFE9C9;
     color: #000000;
     margin: 0;
     padding: 0;
@@ -9,8 +9,8 @@ body {
 
 /* Header */
 header {
-    background-color: #006969;
-    color: #000000;
+    background-color: #2527CF;
+    color: white;
     padding: 30px;
 }
 
@@ -22,43 +22,76 @@ header {
 }
 
 #profile-photo {
-    width: 150px;
-    height: 150px;
+    width: 180px;
+    height: 180px;
     border-radius: 50%;
     border: 3px solid #FFFFFF;
+    background-color: white;
 }
 
 #myAddress {
-	font-style: italic;
-	line-height: 1.6;
+	font-style: normal;
+	line-height: 1.8;
+	color: white;
+	font-weight: 900;
+	text-decoration: underline;
+
 }
 
 #myAddress h2 {
 	color: white;
-	margin-bottom: 10px;
+	margin-bottom: 15px;
+	text-decoration: underline;
+	font-weight: 900;
+}
+#myAddress a:link {
+	color: white;
+	font-weight: 900;
+	text-decoration: underline;
 
+}
+
+#myAddress a:visited {
+	color: #A1170E;
+	font-weight: 900;
+	text-decoration: underline;
 }
 
 /* Navigation */
 .main-navigation {
-
+	text-align: center;
+	font-size:  18px;
+	padding: 15px;
 }
 
 .main-navigation a {
+	color: black;
+	text-decoration: none;
+	padding: 0 15px;
+	font-weight: bold;
 
 }
 
 .main-navigation a:hover {
+	color: #911A00;
 
 }
 
 /* Main content */
-main {
-
+main { 
+	width: 80%;
+	margin: 30px auto;
+	
 }
 
 /* Sections */
 section {
+	background-color: transparent;
+	padding: 20px;
+	marging-bottom: 20px;
+	border-radius: 8px;
+	border: 3px solid black;
+	border-left: 8px solid black;
 
 }
 
